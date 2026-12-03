@@ -1,0 +1,35 @@
+{
+  "ucp": {
+    "version": "2026-08-25",
+    "services": {
+      "dev.ucp.shopping": [
+        {
+          "version": "2026-08-25",
+          "transport": "mcp",
+          "spec": "https://ucp.dev/2026-08-25/specification/overview",
+          "schema": "https://ucp.dev/2026-08-25/services/shopping/mcp.openrpc.json"
+        }
+      ]
+    },
+    "capabilities": {
+      "dev.ucp.shopping.catalog.search": [
+        {
+          "version": "2026-08-25",
+          "spec": "https://ucp.dev/2026-08-25/specification/catalog/search",
+          "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_search.json"
+        }
+      ]
+    }
+  },
+  "keys": [
+    {
+      "kid": "ckt-catalog-1",
+      "kty": "EC",
+      "crv": "P-256",
+      "alg": "ES256",
+      "use": "sig",
+      "x": "8n9BEYE_e7OEF-84SGSTFJnZJCk3ik89UMdKspP3Q9Q",
+      "y": "hIbjdd4OBdQL3jwGanimRwYqg8KLnVh-9259vLLYTD8"
+    }
+  ]
+}
