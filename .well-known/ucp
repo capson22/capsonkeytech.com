@@ -1,0 +1,28 @@
+{
+  "ucp": {
+    "version": "2026-08-25",
+    "capabilities": {
+      "dev.ucp.shopping.catalog": [
+        {
+          "version": "2026-08-25"
+        }
+      ],
+      "dev.ucp.shopping.catalog.search": [
+        {
+          "version": "2026-08-25"
+        }
+      ]
+    }
+  },
+  "keys": [
+    {
+      "kid": "ckt-catalog-1",
+      "kty": "EC",
+      "crv": "P-256",
+      "alg": "ES256",
+      "use": "sig",
+      "x": "8n9BEYE_e7OEF-84SGSTFJnZJCk3ik89UMdKspP3Q9Q",
+      "y": "hIbjdd4OBdQL3jwGanimRwYqg8KLnVh-9259vLLYTD8"
+    }
+  ]
+}
