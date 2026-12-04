@@ -19,7 +19,8 @@
           "schema": "https://ucp.dev/2026-08-25/schemas/shopping/catalog_search.json"
         }
       ]
-    }
+    },
+    "payment_handlers": {}
   },
   "keys": [
     {
